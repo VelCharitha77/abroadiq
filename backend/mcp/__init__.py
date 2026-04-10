@@ -1,0 +1,1 @@
+"""AbroadIQ FastMCP server."""
